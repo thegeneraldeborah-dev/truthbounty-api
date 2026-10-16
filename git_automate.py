@@ -6,6 +6,8 @@ import subprocess
 import sys
 import os
 
+import utils.transport
+import utils.session
 def run_command(cmd, description=""):
     """Execute a shell command"""
     try:
